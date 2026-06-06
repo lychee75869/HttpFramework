@@ -1,0 +1,49 @@
+# === 构建产物 ===
+build/
+build_wsl/
+bin/
+lib/
+*.o
+*.obj
+*.so
+*.a
+*.exe
+
+# === IDE 配置 ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# === CMake 生成文件 ===
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# === 运行时产物 ===
+/logs/
+/log/
+*.log
+
+# === 测试产物 ===
+Testing/
+CTestTestfile.cmake
+
+# === 性能分析 ===
+perf.data
+*.heap
+*.heapprofile
+gmon.out
+
+# === 打包产物 ===
+*.tar.gz
+*.zip
+*.deb
+*.rpm
+
+# === 临时脚本 ===
+fix_*.sh

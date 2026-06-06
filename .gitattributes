@@ -1,0 +1,18 @@
+# 统一换行符为 LF（C++ 跨平台标准）
+*.h    text eol=lf
+*.hpp  text eol=lf
+*.cc   text eol=lf
+*.cpp  text eol=lf
+
+# 构建脚本
+*.cmake text eol=lf
+*.txt   text eol=lf
+*.sh    text eol=lf
+
+# Markdown 文档
+*.md    text eol=lf
+
+# 二进制文件
+*.png   binary
+*.jpg   binary
+*.ico   binary
